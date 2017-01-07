@@ -1,6 +1,6 @@
 - Start vagrant up
 - Open the terminal in your virtual machine
-- Enter `cd Desktop/vagrant/leiden`
+- Enter `cd Desktop/vagrant/leiden2017`
 - **NB**: if you can not find it, type `ls` (list) to see what is inside the current folder, and afterwards `cd X` (change directory) with `X` the folder you would like to enter, or `cd ..` to go back to the lower (previous) directory
 - Enter `git pull`
 - Do some work, do not forget to save it frequently, and if it is a xml-file, to relax-validate it from time to time
