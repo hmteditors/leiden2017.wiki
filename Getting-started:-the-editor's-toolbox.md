@@ -16,7 +16,7 @@ Communication:
 * [Homer's Angels] (https://www.facebook.com/groups/755152554628111/)
 
 Recommended downloads:
-* [On Critical Signs] (https://github.com/hmteditors/leiden/blob/master/writing/BIRD%20Critical%20Signs.pdf)
+* [On Critical Signs] (https://github.com/hmteditors/leiden2017/blob/master/writing/BIRD_Critical_Signs.pdf)
 * [Greek Abbreviations] (https://github.com/hmteditors/leiden2017/blob/master/writing/TWALLAN_Abbreviations.pdf)
 * [Palguide] (https://github.com/hmteditors/leiden/blob/master/writing/palguide.pdf)
 * [Dindorf--part 1] (http://www.homermultitext.org/pd-pdfs/Dindorfius1875a.pdf)
